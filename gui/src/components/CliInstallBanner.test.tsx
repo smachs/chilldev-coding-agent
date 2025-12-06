@@ -238,7 +238,7 @@ describe("CliInstallBanner", () => {
 
       expect(postSpy).toHaveBeenCalledWith(
         "openUrl",
-        "https://docs.continue.dev/guides/cli",
+        "https://go.chilldev.qzz.io/guides/cli",
       );
     });
 

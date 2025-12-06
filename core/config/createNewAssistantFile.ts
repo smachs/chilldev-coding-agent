@@ -2,14 +2,14 @@ import { IDE } from "..";
 import { joinPathsToUri } from "../util/uri";
 
 const DEFAULT_ASSISTANT_FILE = `# This is an example configuration file
-# To learn more, see the full config.yaml reference: https://docs.continue.dev/reference
+# To learn more, see the full config.yaml reference: https://go.chilldev.qzz.io/reference
 
 name: Example Config
 version: 1.0.0
 schema: v1
 
 # Define which models can be used
-# https://docs.continue.dev/customization/models
+# https://go.chilldev.qzz.io/customization/models
 models:
   - name: my gpt-5
     provider: openai
@@ -21,7 +21,7 @@ models:
       ANTHROPIC_API_KEY: \${{ secrets.ANTHROPIC_API_KEY }}
 
 # MCP Servers that Continue can access
-# https://docs.continue.dev/customization/mcp-tools
+# https://go.chilldev.qzz.io/customization/mcp-tools
 mcpServers:
   - uses: anthropic/memory-mcp
 `;

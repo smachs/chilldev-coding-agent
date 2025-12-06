@@ -2,14 +2,13 @@ import { isOnPremSession } from "core/control-plane/AuthTypes";
 import React from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { AssistantAndOrgListbox } from "../../components/AssistantAndOrgListbox";
+import { CliInstallBanner } from "../../components/CliInstallBanner";
 import Alert from "../../components/gui/Alert";
 import { Divider } from "../../components/ui/Divider";
 import { TabGroup } from "../../components/ui/TabGroup";
 import { useAuth } from "../../context/Auth";
 import { useNavigationListener } from "../../hooks/useNavigationListener";
 import { bottomTabSections, getAllTabs, topTabSections } from "./configTabs";
-import { CliInstallBanner } from "../../components/CliInstallBanner";
-import { AccountDropdown } from "./features/account/AccountDropdown";
 
 function ConfigPage() {
   useNavigationListener();
@@ -68,9 +67,9 @@ function ConfigPage() {
             />
           ))}
 
-          <Divider />
+          {/* <Divider /> */}
 
-          <AccountDropdown />
+          {/* <AccountDropdown /> */}
         </div>
       </div>
 

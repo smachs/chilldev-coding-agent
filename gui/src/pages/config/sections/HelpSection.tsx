@@ -179,25 +179,28 @@ export function HelpSection() {
           <h3 className="mb-3 text-base font-medium">Resources</h3>
           <Card className="!p-0">
             <div className="flex flex-col">
-              <ConfigRow
+              {/* <ConfigRow
                 title="Continue Hub"
                 description="Visit hub.continue.dev to explore custom agents and blocks"
                 icon={LinkIcon}
                 onClick={() =>
-                  ideMessenger.post("openUrl", "https://hub.continue.dev/")
+                  ideMessenger.post("openUrl", "https://go.chilldev.qzz.io/hub")
                 }
-              />
+              /> */}
 
               <ConfigRow
                 title="Documentation"
-                description="Learn how to configure and use Continue"
+                description="Learn how to configure and use ChillDev"
                 icon={LinkIcon}
                 onClick={() =>
-                  ideMessenger.post("openUrl", "https://docs.continue.dev/")
+                  ideMessenger.post(
+                    "openUrl",
+                    "https://go.chilldev.qzz.io/agent-docs",
+                  )
                 }
               />
 
-              <ConfigRow
+              {/* <ConfigRow
                 title="Have an issue?"
                 description="Let us know on GitHub and we'll do our best to resolve it"
                 icon={LinkIcon}
@@ -207,14 +210,17 @@ export function HelpSection() {
                     "https://github.com/continuedev/continue/issues/new/choose",
                   )
                 }
-              />
+              /> */}
 
               <ConfigRow
                 title="Join the community!"
-                description="Join us on Discord to stay up-to-date on the latest developments"
+                description="Join us on Discord to stay up-to-date"
                 icon={LinkIcon}
                 onClick={() =>
-                  ideMessenger.post("openUrl", "https://discord.gg/vapESyrFmJ")
+                  ideMessenger.post(
+                    "openUrl",
+                    "https://go.chilldev.qzz.io/discord-invite",
+                  )
                 }
               />
             </div>

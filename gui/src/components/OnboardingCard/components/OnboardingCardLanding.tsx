@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { Button, SecondaryButton } from "../..";
+import { Button } from "../..";
 import { useAuth } from "../../../context/Auth";
 import { IdeMessengerContext } from "../../../context/IdeMessenger";
 import { useCreditStatus } from "../../../hooks/useCredits";
@@ -61,7 +61,7 @@ export function OnboardingCardLanding({
         <ContinueLogo height={75} />
       </div>
 
-      {outOfStarterCredits ? (
+      {/* {outOfStarterCredits ? (
         <>
           <p className="xs:w-3/4 w-full text-sm">
             You've used all your starter credits! Click below to purchase
@@ -93,11 +93,19 @@ export function OnboardingCardLanding({
             Log in to Continue Hub
           </Button>
         </>
-      )}
+      )} */}
 
-      <SecondaryButton onClick={onSelectConfigure} className="w-full">
-        Or, configure your own models
-      </SecondaryButton>
+      <p className="text-md w-full">Ready to unlock smart coding?</p>
+      <p className="mb-5 mt-0 w-full text-sm">
+        Add your API keys to enable your models.
+      </p>
+
+      <Button
+        onClick={onSelectConfigure}
+        className="mt-4 grid w-full grid-flow-col items-center gap-2"
+      >
+        Configure API Keys
+      </Button>
     </div>
   );
 }

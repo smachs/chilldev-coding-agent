@@ -217,7 +217,7 @@ export function History() {
         <Button variant="secondary" size="sm" onClick={showClearSessionsDialog}>
           Clear chats
         </Button>
-        <span
+        {/* <span
           className="text-description text-2xs"
           data-testid="history-sessions-note"
         >
@@ -227,7 +227,7 @@ export function History() {
               ? "%USERPROFILE%/.continue"
               : "~/.continue/sessions"}
           </span>
-        </span>
+        </span> */}
       </div>
     </div>
   );

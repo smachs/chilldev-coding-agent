@@ -78,17 +78,20 @@ export function OnboardingCardTabs({
    * If `showFreeTrialExceededAlert` is true, they've used the Hub, so show
    * upgrade first.
    */
+  // const tabs = showFreeTrialExceededAlert
+  //   ? [
+  //       OnboardingModes.MODELS_ADD_ON,
+  //       OnboardingModes.API_KEY,
+  //       OnboardingModes.LOCAL,
+  //     ]
+  //   : [
+  //       OnboardingModes.API_KEY,
+  //       OnboardingModes.LOCAL,
+  //       OnboardingModes.MODELS_ADD_ON,
+  //     ];
   const tabs = showFreeTrialExceededAlert
-    ? [
-        OnboardingModes.MODELS_ADD_ON,
-        OnboardingModes.API_KEY,
-        OnboardingModes.LOCAL,
-      ]
-    : [
-        OnboardingModes.API_KEY,
-        OnboardingModes.LOCAL,
-        OnboardingModes.MODELS_ADD_ON,
-      ];
+    ? [OnboardingModes.API_KEY, OnboardingModes.LOCAL]
+    : [OnboardingModes.API_KEY, OnboardingModes.LOCAL];
   return (
     <div>
       <div className="hidden sm:block">

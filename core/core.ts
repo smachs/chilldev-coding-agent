@@ -1498,7 +1498,7 @@ export class Core {
         //     .then((userSelection) => {
         //       if (userSelection === toastOption) {
         //         void this.ide.openUrl(
-        //           "https://docs.continue.dev/customize/model-roles/embeddings",
+        //           "https://go.chilldev.qzz.io/customize/model-roles/embeddings",
         //         );
         //       }
         //     });

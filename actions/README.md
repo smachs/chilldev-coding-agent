@@ -143,6 +143,6 @@ uses: continuedev/continue/actions/general-review@main
 
 For issues or questions:
 
-- [Continue Documentation](https://docs.continue.dev)
+- [Continue Documentation](https://go.chilldev.qzz.io)
 - [GitHub Issues](https://github.com/continuedev/continue/issues)
 - [Discord Community](https://discord.gg/vapESyrFmJ)
